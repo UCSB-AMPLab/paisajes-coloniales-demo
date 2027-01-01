@@ -329,7 +329,9 @@
    in the head of the page, from the drawings of _data/glossary_icons.yml.
 
    The icon is a mask filled with the link's own colour, so a theme's colours
-   and the link's state apply to it. The pseudo-element is an inline box that
+   and the link's state apply to it. The colour is painted only inside the
+   icon's square, a little smaller than the mask, because Safari leaves the
+   rest of an inline box unmasked. The pseudo-element is an inline box that
    holds a word joiner and carries the mask on its padding: the joiner keeps
    the icon on the line of the link's first word, and the empty alternative
    text keeps it out of the link's accessible name. Generated content is not
@@ -360,7 +362,7 @@ a.glossary-inline-link:not(.glossary-callout)::before {
   content: "\2060" / "";
   display: var(--glossary-link-show, none);
   padding-left: calc(0.92em + 0.32em);
-  background-color: currentColor;
+  background: linear-gradient(currentColor, currentColor) no-repeat left 0.02em bottom 0.12em / 0.88em 0.88em;
   opacity: 0.8;
   -webkit-mask: var(--glossary-link-icon) no-repeat left 0 bottom 0.1em / 0.92em 0.92em;
   mask: var(--glossary-link-icon) no-repeat left 0 bottom 0.1em / 0.92em 0.92em;
@@ -369,13 +371,12 @@ a.glossary-inline-link:not(.glossary-callout)::before {
   print-color-adjust: exact;
 }
 
-/* In forced colors the browser replaces background colours, which would
-   leave the mask empty. The icon keeps its own colour and takes the one the
+/* In forced colors the icon keeps its own colour and takes the one the
    browser gives a link. */
 @media (forced-colors: active) {
   a.glossary-inline-link:not(.glossary-callout)::before {
     forced-color-adjust: none;
-    background-color: LinkText;
+    color: LinkText;
     opacity: 1;
   }
 }
