@@ -3284,7 +3284,7 @@
     return total;
   }
 
-  // ../../storytelling/juancobo-telar/node_modules/lenis/dist/lenis.mjs
+  // node_modules/lenis/dist/lenis.mjs
   var version = "1.3.26";
   function clamp(min, input, max) {
     return Math.max(min, Math.min(input, max));
@@ -4264,7 +4264,7 @@
     }
   };
 
-  // ../../storytelling/juancobo-telar/node_modules/lenis/dist/lenis-snap.mjs
+  // node_modules/lenis/dist/lenis-snap.mjs
   function debounce2(callback, delay) {
     let timer;
     return function(...args) {
