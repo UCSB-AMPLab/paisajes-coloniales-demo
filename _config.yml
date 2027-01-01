@@ -15,6 +15,7 @@ collection_mode: false
 
 # Story Interface Settings
 story_interface:
+  read_in_order: true # Set to true to add a card at the end of each story that leads to the next one
   show_on_homepage: true # Set to false to hide stories section from homepage (stories still accessible via direct URL)
   show_story_steps: true # Set to false to hide "Step X" overlay in stories
   show_object_credits: true # Set to true to display object credits badge (bottom-left corner, dismissable)
@@ -138,8 +139,8 @@ show_drafts: false
 
 # Telar Settings (version information)
 telar:
-  version: "1.8.2"
-  release_date: "2026-10-16"
+  version: "1.8.4"
+  release_date: "2027-01-01"
 
 # Plugins
 plugins:

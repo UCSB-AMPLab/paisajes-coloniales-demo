@@ -9,7 +9,7 @@
  * base path extraction in both manifest URL building and panel content
  * formatting.
  *
- * @version v1.8.0
+ * @version v1.8.3
  */
 
 // Escaping has one implementation for every bundle, in objects-filter/escape.js.
