@@ -458,8 +458,9 @@ a.glossary-inline-link:not(.glossary-callout)::before {
   color: var(--color-link);
 }
 
-/* Blockquote Styling */
-.offcanvas-body blockquote {
+/* Blockquote Styling, in the panels and on a glossary entry's own page */
+.offcanvas-body blockquote,
+.glossary-content blockquote {
   margin: 1.5rem 0;
   padding: 1rem 1.5rem;
   border-left: 4px solid;
@@ -486,7 +487,8 @@ a.glossary-inline-link:not(.glossary-callout)::before {
   margin-bottom: 0;
 }
 
-.offcanvas-body blockquote p:last-child {
+.offcanvas-body blockquote p:last-child,
+.glossary-content blockquote p:last-child {
   margin-bottom: 0;
 }
 
