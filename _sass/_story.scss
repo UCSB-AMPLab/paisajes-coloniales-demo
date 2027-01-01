@@ -1550,6 +1550,8 @@ $nav-buttons-clearance: calc(max(1rem, env(safe-area-inset-right)) + 66px + 0.75
   align-items: stretch;
   background: #f5f7fa;
   color: var(--color-body);
+  // The shadow a viewer plate has on its top edge, seen while the card slides up.
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.15), 0 -6px 24px rgba(0, 0, 0, 0.12);
   transition: transform var(--card-motion-duration) var(--card-motion-easing);
 
   &[hidden] {
